@@ -57,11 +57,10 @@ AI wrote x86-64 machine code directly into a Linux ELF executable. The HTTP serv
 
 Just two files:
 
-**website** — the web server and the page.
-**Dockerfile** — packages and starts it.
+1. **website** — the web server and the page.
+2. **Dockerfile** — packages and starts it.
 
-Want to change the website? Edit the binary.
-
+Want to change the website? Edit the binary.  
 This is practically unmaintainable by humans.
 
 **But who’s still writing code these days?**
