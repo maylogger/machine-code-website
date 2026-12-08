@@ -40,7 +40,6 @@ No technology choices, no source code.
 - No Node.js runtime
 - No assembly language
 - No frameworks
-- No packages
 - No CI/CD
 
 **No source code. No compilation.**
@@ -54,7 +53,7 @@ Just two files:
 1. **website** — the web server and the page.
 2. **Dockerfile** — packages and starts it.
 
-Want to change the website? Edit the binary.  
+Want to change the website? Ask AI to edit the binary.  
 This is practically unmaintainable by humans.
 
 **But who’s still writing code these days?**
