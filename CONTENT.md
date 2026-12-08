@@ -42,7 +42,6 @@ No technology choices, no source code.
 - No frameworks
 - No packages
 - No CI/CD
-- No scripts that generate machine code
 
 **No source code. No compilation.**
 
