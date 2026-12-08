@@ -23,12 +23,12 @@ The direction of Tailwind Typography `prose`. Not the full plugin.
 
 ## Color
 
-The direction of Tailwind Typography `prose` on a light page. Not the full plugin.
+The direction of Tailwind Typography `prose-invert` on a dark page. Not the full plugin.
 
-- Background: white
-- Body text: #374151
-- Headings and bold: #111827
-- Links: #111827, underlined, not blue
+- Background: #111827
+- Body text: #d1d5db
+- Headings and bold: #ffffff
+- Links: #ffffff, underlined, not blue
 
 ## Content
 
