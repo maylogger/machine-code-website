@@ -16,19 +16,14 @@ FROM scratch
 COPY --chmod=755 website /website
 EXPOSE 80
 ENTRYPOINT ["/website"]
-```
 
 When finished, the directory contains only:
 
-```text
 ├── Dockerfile
 └── website
-```
 
-`website` is both the server and the page. There is no other program or file.
+website is both the server and the page. There is no other program or file.
 
-## Deploy
-
-```bash
+Deploy
 vercel deploy --prod
 ```
