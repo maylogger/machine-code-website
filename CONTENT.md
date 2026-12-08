@@ -4,11 +4,9 @@
 
 - Language: en
 - Title: Machine Code Website
-- Description: AI built a live website by writing x86-64 machine code into one Linux ELF file. No source code. No compilation.
+- Description: AI writes the website for you as a single machine-code file. No technology choices, no source code.
 
 ## Layout
-
-The direction of Tailwind Typography `prose`. Not the full plugin.
 
 - Mobile friendly
 - Viewport: width=device-width, initial-scale=1
@@ -23,8 +21,6 @@ The direction of Tailwind Typography `prose`. Not the full plugin.
 
 ## Color
 
-The direction of Tailwind Typography `prose-invert` on a dark page. Not the full plugin.
-
 - Background: #111827
 - Body text: #d1d5db
 - Headings and bold: #ffffff
@@ -32,11 +28,9 @@ The direction of Tailwind Typography `prose-invert` on a dark page. Not the full
 
 ## Content
 
-Introducing **Machine Code Website**.
+AI writes the website for you as a single machine-code file.
 
-I wanted to try an experiment: could AI build a website without writing source code—just machine code?
-
-It worked. One shot. Deployed and live.
+No technology choices, no source code.
 
 - No C
 - No Rust

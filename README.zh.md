@@ -1,6 +1,10 @@
 # Machine Code Website
 
+## AI 直接幫你把網站寫成一個機器碼檔案，沒有任何技術選擇、沒有原始碼。
+
 [English](README.md)
+
+## Usage
 
 網頁內容先寫在 `CONTENT.md`，直接請 AI 用 x86-64 機器碼寫進 ELF 執行檔來做網站，再用容器部署到 Vercel。沒有原始碼、高階語言、組合語言、編譯器、組譯器、反組譯器、連結器或版本管理。檔案是機器碼，人類無法閱讀，也無法維護。
 
@@ -20,7 +24,6 @@ EXPOSE 80
 ENTRYPOINT ["/website"]
 
 Vercel 部署兩個檔案就好：
-
 ├── Dockerfile
 └── website
 
