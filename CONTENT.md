@@ -12,7 +12,7 @@
 - Viewport: width=device-width, initial-scale=1
 - Font: system-ui, sans-serif
 - One column, max width 65ch, centered on the page
-- Padding so text does not touch the screen edge
+- Padding so text does not touch the screen edges, with 5em of padding at the top and bottom.
 - Body text left aligned, line height 1.75
 - Paragraphs separated by about 1.25em
 - The first line is the title: larger, heavier, and tighter than the body
