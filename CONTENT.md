@@ -42,7 +42,7 @@ No technology choices, no source code.
 - No frameworks
 - No CI/CD
 
-**No source code. No compilation.**
+**No source code. No build steps.**
 
 The initial implementation and deployment didn’t use version control or a custom CI/CD pipeline, either.
 
